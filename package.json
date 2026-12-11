@@ -5,6 +5,9 @@
   "license": "MIT",
   "description": "Project that checks if your project has any dependencies that have been updated with a major version.",
   "packageManager": "pnpm@11.21.0",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
   "keywords": [
     "dependencies",
     "npm",
@@ -43,7 +46,7 @@
     "lint": "eslint . --fix"
   },
   "dependencies": {
-    "npm-check-updates": "^22.2.9"
+    "npm-check-updates": "^23.1.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
