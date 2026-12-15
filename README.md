@@ -3,6 +3,11 @@
 [![npm version](https://img.shields.io/npm/v/@zityhub/check-updates)](https://www.npmjs.com/package/@zityhub/check-updates)
 [![CI](https://github.com/zityhub/check-updates/actions/workflows/ci.yml/badge.svg)](https://github.com/zityhub/check-updates/actions/workflows/ci.yml)
 
+## Requirements
+
+Node.js `^22.22.2 || ^24.15.0 || >=26.0.0`, the same range required by
+[npm-check-updates](https://www.npmjs.com/package/npm-check-updates).
+
 ## Installation
 
 Install it as a development dependency:
